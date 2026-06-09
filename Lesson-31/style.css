@@ -1,0 +1,84 @@
+/* SERVICE BLOCK */
+.services {
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.services-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.services-title h4 {
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #0077FF;
+}
+
+.services-title h2 {
+    font-weight: 700;
+    font-size: 45px;
+    text-transform: capitalize;
+    margin: 15px 0;
+}
+
+.services-title h2 span {
+    color: #0077FF;
+}
+
+.services-title p {
+    width: 43%;
+    text-align: center;
+}
+
+.services-cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.services-card {
+    width: 400px;
+    border: 2px solid white;
+    padding: 30px 30px 45px;
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+}
+
+.services-card img {
+    width: 75px;
+}
+
+.services-card h3 {
+    font-weight: 700;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.services-card p {
+    color: #333333;
+}
+
+.services-card a {
+    margin-top: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.services-card a img {
+    width: 20px;
+    margin-left: 10px;
+    margin-top: 7px;
+    display: inline-block;
+}
+
+.services-card:hover {
+    background-color: #0077FF;
+}
+
+.services-card:hover h3,
+.services-card:hover p,
+.services-card:hover span a {
+    color: white;
+}

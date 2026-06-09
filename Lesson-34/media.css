@@ -1,0 +1,71 @@
+@media screen and (max-width: 1000px) {
+    .hero-text {
+        width: 50%;
+        margin-top: 5%;
+    }
+    .hero-img{
+        width: 40%;
+    }
+}
+
+@media screen and (max-width: 740px){
+    nav{
+        display: block;
+    }
+    .nav-links{
+        display: block;
+    }
+    .nav-links li{
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    .hero-btns button{
+        margin-top: 10px;
+    }
+    .milestone-cards{
+        flex-wrap: wrap;
+    }
+    .milestone-card{
+        margin-top: 10px;
+    }
+    .testimonials-cards{
+        flex-wrap: wrap;
+    }
+    .testimonial-card{
+        width: 45%;
+        margin-top: 10px;
+    }
+    .footer{
+        display: block;
+    }
+    .footer-logo{
+        margin-top: 20px;
+    }
+}
+@media screen and (max-width: 650px){
+    .services{
+        text-align: center;
+    }
+    .services-cards{
+        display: block;
+    }
+    .services-card{
+        width: 95%;
+        margin-top: 10px;
+    }
+}
+
+@media screen and (max-width: 550px){
+    .hero-img{
+        display: none;
+    }
+    .hero-text{
+        width: 100%;
+    }
+    .milestone-card{
+        width: 100%;
+    }
+    .testimonial-card{
+        width: 100%;
+    }
+}

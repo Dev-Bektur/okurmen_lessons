@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Work Sans", sans-serif;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+    /* border: 1px solid red; */
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.nav-logo{
+    display: flex;
+    align-items: center;
+    /* background-color: lightcoral; */
+}
+.nav-logo h3{
+    font-weight: 500;
+    font-size: 25px;
+    margin-left: 6px;
+}
+.nav-logo img{
+    width: 50px;
+    border: 1px solid red;
+}
+/* NAV-LINKS */
+.nav-links{
+    display: flex;
+    align-items: center;
+    /* background-color: antiquewhite; */
+}
+.nav-links li{
+    list-style: none;
+    margin-left: 40px;
+    font-weight: 600;
+    font-size: 18px;
+}
+/* hero block */
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero-text{
+    width: 45%;
+}
+.hero-text h4{
+    font-weight: 600;
+    font-size: 25px;
+}
+.hero-text h1{
+    font-weight: 700;
+    font-size: 50px;
+    margin: 10px 0;
+}
+.hero-text h1 span{
+    color: #0077FF;
+    font-size: 60px;
+}
+.hero-text p{
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 40px
+}
+.hero-btns{
+
+}
+.hero-btns button{
+    font-size: 20px;
+    font-weight: 600;
+    background-color: white;
+    color: #0077FF;
+    padding: 13px 40px;
+    border: 2px solid #0077FF;
+    border-radius: 50px;
+}
+.hero-btns button img{
+    width: 18px;
+    margin-left: 10px;
+}
+.hero-btns button:hover{
+    background-color: #0077FF;
+    color: white;
+}
+.hero-img{
+    width: 45%;
+    border: 1px solid red;
+}
+.hero-img img{
+    width: 100%;
+}

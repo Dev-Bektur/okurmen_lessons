@@ -1,0 +1,96 @@
+/* container с прошлых уроков */
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    margin-top: 100px;
+    margin-bottom: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonials h4 {
+    text-transform: uppercase;
+    color: #0077FF;
+    font-weight: 600;
+    font-size: 20px;
+}
+.testimonials h2 {
+    margin: 43px 0 50px;
+    font-size: 50px;
+    text-transform: capitalize;
+}
+.stars{
+    margin: 20px auto;
+}
+.stars img {
+    width: 20px;
+}
+.testimonials-cards {
+    display: flex;
+    justify-content: space-between;
+}
+.testimonial-card {
+    padding: 30px 20px;
+    border-radius: 15px;
+    border: 1px solid #DDDDDD;
+    text-align: center;
+    width: 20%;
+}
+.testimonial-card .card-img img {
+    width: 150px;
+    border-radius: 50%;
+}
+.testimonial-card p{
+    text-align: start;
+}
+.card-name {
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 20px 0 5px;
+}
+.card-position {
+    color: #666666;
+}
+
+/* FOOTER */
+.footer-logo{
+    display: flex;
+    align-items: center;
+}
+
+.footer-logo h3{
+    font-weight: 700;
+    font-size: 25px;
+    color: white;
+    margin-right: 10px;
+}
+.footer-logo p{
+    color: #79B2F2;
+}
+
+.footer-contact{
+    display: flex;
+    align-items: center;
+}
+
+.footer-contact h4{
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 18px;
+    color: #79B2F2;
+    margin-right: 15px;
+}
+footer{
+    background-color: #0077FF;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+}

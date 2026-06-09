@@ -1,0 +1,51 @@
+/* container с прошлых уроков */
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* OUR MILESTONES */
+.milestones {
+    background-color: #0077FF;
+    padding: 100px 0 150px;
+}
+
+.milestones h4 {
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #E9EFFF;
+    text-align: center;
+}
+
+.milestones h2 {
+    font-weight: 700;
+    font-size: 45px;
+    margin: 24px 0 70px;
+    color: white;
+    text-align: center;
+}
+
+.milestone-cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.milestone-card {
+    width: 290px;
+    border-radius: 15px;
+    background-color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.milestone-card h3 {
+    font-weight: 700;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.milestone-card p {
+    font-weight: 600;
+    font-size: 20px;
+}
